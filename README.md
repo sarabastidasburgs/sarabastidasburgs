@@ -12,16 +12,7 @@
 📫 Contacto: **sarabastidasburgos@gmail.com**
 <!--Intro end-->
   </p>
-<br>
 
-<h2 >Tecnologías conocidas👨🏻‍💻</h2>
-<!--tech stack icons-->
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=androidstudio,c,cs,cpp,java,php,dart,flutter,py,css,html,js,nodejs,mysql,git,github,docker,postman,vscode,bash,linux,ai,ps&perline=12" />
-  </a>
-</p>
-<br>
 
 
 
